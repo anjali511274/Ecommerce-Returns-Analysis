@@ -1,0 +1,397 @@
+return_id,order_id,return_requested_on,return_reason,refund_amount,return_status
+RT0001,OD00002,2025-07-08,Changed mind,4069,Refunded
+RT0002,OD00030,2025-07-09,Size/fit issue,379,Refunded
+RT0003,OD00011,2025-07-13,Size/fit issue,919,Refunded
+RT0004,OD00090,2025-07-13,Changed mind,1318,Refunded
+RT0005,OD00060,2025-07-14,Changed mind,2519,Refunded
+RT0006,OD00029,2025-07-15,Wrong item delivered,579,Refunded
+RT0007,OD00051,2025-07-17,Size/fit issue,3238,Pending
+RT0008,OD00041,2025-07-17,Size/fit issue,3117,Refunded
+RT0009,OD00024,2025-07-18,Size/fit issue,1039,Refunded
+RT0010,OD00119,2025-07-18,Changed mind,2519,Refunded
+RT0011,OD00057,2025-07-18,Size/fit issue,909,Refunded
+RT0012,OD00122,2025-07-18,Size/fit issue,1118,Pending
+RT0013,OD00126,2025-07-20,Wrong item delivered,769,Refunded
+RT0014,OD00124,2025-07-21,Not as described,469,Refunded
+RT0015,OD00182,2025-07-21,Changed mind,2018,Refunded
+RT0016,OD00224,2025-07-22,Size/fit issue,1039,Refunded
+RT0017,OD00184,2025-07-22,Not as described,379,Refunded
+RT0018,OD00172,2025-07-23,Size/fit issue,969,Refunded
+RT0019,OD00115,2025-07-23,Size/fit issue,0,Rejected
+RT0020,OD00192,2025-07-23,Size/fit issue,579,Refunded
+RT0021,OD00202,2025-07-24,Size/fit issue,499,Refunded
+RT0022,OD00120,2025-07-24,Size/fit issue,1647,Refunded
+RT0023,OD00123,2025-07-24,Not as described,0,Rejected
+RT0024,OD00171,2025-07-25,Not as described,0,Rejected
+RT0025,OD00214,2025-07-25,Size/fit issue,579,Refunded
+RT0026,OD00187,2025-07-26,Changed mind,879,Refunded
+RT0027,OD00135,2025-07-26,Not as described,509,Pending
+RT0028,OD00129,2025-07-26,Size/fit issue,919,Refunded
+RT0029,OD00245,2025-07-26,Size/fit issue,969,Refunded
+RT0030,OD00249,2025-07-28,Size/fit issue,1138,Refunded
+RT0031,OD00198,2025-07-29,Size/fit issue,919,Refunded
+RT0032,OD00280,2025-07-30,Size/fit issue,0,Rejected
+RT0033,OD00228,2025-07-30,Not as described,3559,Refunded
+RT0034,OD00274,2025-07-31,Size/fit issue,509,Refunded
+RT0035,OD00275,2025-08-01,Not as described,979,Refunded
+RT0036,OD00270,2025-08-02,Size/fit issue,919,Refunded
+RT0037,OD00305,2025-08-02,Not as described,2049,Refunded
+RT0038,OD00332,2025-08-02,Changed mind,7017,Refunded
+RT0039,OD00291,2025-08-02,Wrong item delivered,659,Refunded
+RT0040,OD00319,2025-08-03,Wrong item delivered,879,Refunded
+RT0041,OD00197,2025-08-03,Damaged in transit,149,Refunded
+RT0042,OD00260,2025-08-03,Size/fit issue,269,Refunded
+RT0043,OD00300,2025-08-03,Changed mind,1769,Refunded
+RT0044,OD00257,2025-08-04,Delivered late,1678,Refunded
+RT0045,OD00299,2025-08-05,Size/fit issue,0,Rejected
+RT0046,OD00390,2025-08-08,Size/fit issue,559,Pending
+RT0047,OD00435,2025-08-08,Not as described,749,Refunded
+RT0048,OD00442,2025-08-08,Size/fit issue,0,Rejected
+RT0049,OD00449,2025-08-09,Size/fit issue,919,Refunded
+RT0050,OD00436,2025-08-10,Size/fit issue,469,Refunded
+RT0051,OD00432,2025-08-12,Size/fit issue,919,Refunded
+RT0052,OD00381,2025-08-12,Not as described,379,Refunded
+RT0053,OD00418,2025-08-13,Size/fit issue,2049,Refunded
+RT0054,OD00482,2025-08-13,Size/fit issue,1619,Pending
+RT0055,OD00458,2025-08-13,Not as described,979,Refunded
+RT0056,OD00453,2025-08-13,Changed mind,738,Pending
+RT0057,OD00477,2025-08-13,Size/fit issue,0,Rejected
+RT0058,OD00445,2025-08-13,Not as described,2049,Refunded
+RT0059,OD00469,2025-08-14,Damaged in transit,5919,Refunded
+RT0060,OD00466,2025-08-14,Not as described,509,Refunded
+RT0061,OD00430,2025-08-15,Not as described,979,Pending
+RT0062,OD00457,2025-08-15,Size/fit issue,0,Rejected
+RT0063,OD00372,2025-08-15,Delivered late,1677,Pending
+RT0064,OD00518,2025-08-16,Size/fit issue,1119,Refunded
+RT0065,OD00520,2025-08-16,Size/fit issue,379,Refunded
+RT0066,OD00485,2025-08-16,Size/fit issue,0,Rejected
+RT0067,OD00412,2025-08-16,Not as described,489,Refunded
+RT0068,OD00498,2025-08-17,Size/fit issue,4098,Refunded
+RT0069,OD00507,2025-08-18,Wrong item delivered,2078,Refunded
+RT0070,OD00537,2025-08-18,Delivered late,979,Refunded
+RT0071,OD00438,2025-08-18,Not as described,489,Refunded
+RT0072,OD00480,2025-08-19,Not as described,2519,Refunded
+RT0073,OD00613,2025-08-19,Size/fit issue,1319,Refunded
+RT0074,OD00479,2025-08-19,Damaged in transit,759,Refunded
+RT0075,OD00535,2025-08-19,Wrong item delivered,0,Rejected
+RT0076,OD00528,2025-08-20,Size/fit issue,549,Refunded
+RT0077,OD00538,2025-08-21,Size/fit issue,499,Refunded
+RT0078,OD00515,2025-08-21,Size/fit issue,919,Refunded
+RT0079,OD00513,2025-08-22,Damaged in transit,369,Refunded
+RT0080,OD00509,2025-08-22,Delivered late,419,Refunded
+RT0081,OD00585,2025-08-23,Delivered late,619,Refunded
+RT0082,OD00619,2025-08-23,Size/fit issue,579,Refunded
+RT0083,OD00618,2025-08-23,Changed mind,1319,Refunded
+RT0084,OD00644,2025-08-24,Not as described,3559,Refunded
+RT0085,OD00609,2025-08-24,Size/fit issue,979,Refunded
+RT0086,OD00579,2025-08-24,Size/fit issue,379,Refunded
+RT0087,OD00637,2025-08-25,Not as described,379,Refunded
+RT0088,OD00638,2025-08-26,Size/fit issue,719,Refunded
+RT0089,OD00701,2025-08-26,Changed mind,829,Refunded
+RT0090,OD00601,2025-08-27,Size/fit issue,659,Refunded
+RT0091,OD00659,2025-08-27,Not as described,569,Refunded
+RT0092,OD00658,2025-08-27,Size/fit issue,1039,Refunded
+RT0093,OD00688,2025-08-27,Size/fit issue,6147,Refunded
+RT0094,OD00592,2025-08-27,Damaged in transit,1559,Refunded
+RT0095,OD00666,2025-08-28,Not as described,579,Refunded
+RT0096,OD00695,2025-08-28,Changed mind,10497,Refunded
+RT0097,OD00657,2025-08-30,Damaged in transit,7767,Refunded
+RT0098,OD00646,2025-08-30,Changed mind,1019,Refunded
+RT0099,OD00680,2025-08-31,Size/fit issue,919,Refunded
+RT0100,OD00769,2025-08-31,Size/fit issue,837,Refunded
+RT0101,OD00721,2025-08-31,Changed mind,829,Refunded
+RT0102,OD00759,2025-09-02,Wrong item delivered,769,Refunded
+RT0103,OD00632,2025-09-02,Wrong item delivered,1887,Refunded
+RT0104,OD00731,2025-09-02,Not as described,279,Refunded
+RT0105,OD00765,2025-09-03,Not as described,159,Refunded
+RT0106,OD00788,2025-09-03,Size/fit issue,579,Refunded
+RT0107,OD00785,2025-09-05,Size/fit issue,0,Rejected
+RT0108,OD00812,2025-09-07,Size/fit issue,579,Refunded
+RT0109,OD00800,2025-09-07,Not as described,0,Rejected
+RT0110,OD00890,2025-09-08,Size/fit issue,2757,Refunded
+RT0111,OD00775,2025-09-08,Wrong item delivered,0,Rejected
+RT0112,OD00802,2025-09-08,Size/fit issue,719,Refunded
+RT0113,OD00889,2025-09-09,Damaged in transit,218,Pending
+RT0114,OD00870,2025-09-10,Damaged in transit,1309,Refunded
+RT0115,OD00867,2025-09-11,Changed mind,0,Rejected
+RT0116,OD00794,2025-09-11,Changed mind,839,Refunded
+RT0117,OD00862,2025-09-11,Not as described,738,Refunded
+RT0118,OD00886,2025-09-12,Not as described,579,Refunded
+RT0119,OD00882,2025-09-12,Wrong item delivered,559,Refunded
+RT0120,OD00857,2025-09-12,Size/fit issue,629,Refunded
+RT0121,OD00973,2025-09-14,Damaged in transit,1169,Refunded
+RT0122,OD00991,2025-09-14,Size/fit issue,579,Refunded
+RT0123,OD00918,2025-09-14,Wrong item delivered,2637,Refunded
+RT0124,OD00855,2025-09-16,Delivered late,2338,Refunded
+RT0125,OD00856,2025-09-17,Size/fit issue,269,Refunded
+RT0126,OD00950,2025-09-17,Size/fit issue,1239,Refunded
+RT0127,OD01023,2025-09-18,Size/fit issue,579,Refunded
+RT0128,OD00946,2025-09-18,Not as described,0,Rejected
+RT0129,OD00958,2025-09-18,Not as described,2049,Refunded
+RT0130,OD01004,2025-09-18,Size/fit issue,1039,Pending
+RT0131,OD00930,2025-09-19,Wrong item delivered,109,Refunded
+RT0132,OD01008,2025-09-19,Damaged in transit,109,Refunded
+RT0133,OD00935,2025-09-20,Wrong item delivered,0,Rejected
+RT0134,OD01007,2025-09-20,Size/fit issue,419,Refunded
+RT0135,OD00999,2025-09-21,Size/fit issue,0,Rejected
+RT0136,OD01002,2025-09-21,Changed mind,559,Refunded
+RT0137,OD01045,2025-09-21,Wrong item delivered,2217,Pending
+RT0138,OD01057,2025-09-22,Damaged in transit,309,Refunded
+RT0139,OD01035,2025-09-22,Size/fit issue,499,Refunded
+RT0140,OD01104,2025-09-23,Size/fit issue,919,Refunded
+RT0141,OD00976,2025-09-23,Not as described,469,Refunded
+RT0142,OD01063,2025-09-23,Wrong item delivered,0,Rejected
+RT0143,OD01054,2025-09-24,Size/fit issue,1319,Refunded
+RT0144,OD01079,2025-09-24,Damaged in transit,1079,Pending
+RT0145,OD01029,2025-09-24,Size/fit issue,719,Refunded
+RT0146,OD01050,2025-09-24,Size/fit issue,2049,Refunded
+RT0147,OD01020,2025-09-25,Damaged in transit,0,Rejected
+RT0148,OD01046,2025-09-26,Changed mind,0,Rejected
+RT0149,OD01044,2025-09-28,Size/fit issue,499,Refunded
+RT0150,OD01121,2025-09-29,Size/fit issue,0,Rejected
+RT0151,OD01213,2025-09-30,Not as described,2247,Refunded
+RT0152,OD01070,2025-09-30,Not as described,1958,Refunded
+RT0153,OD01116,2025-10-01,Size/fit issue,269,Refunded
+RT0154,OD01170,2025-10-01,Not as described,1169,Refunded
+RT0155,OD01233,2025-10-01,Changed mind,229,Refunded
+RT0156,OD01183,2025-10-02,Not as described,269,Refunded
+RT0157,OD01191,2025-10-02,Changed mind,3499,Refunded
+RT0158,OD01138,2025-10-03,Delivered late,398,Refunded
+RT0159,OD01153,2025-10-03,Damaged in transit,1539,Refunded
+RT0160,OD01167,2025-10-03,Changed mind,13418,Pending
+RT0161,OD01210,2025-10-03,Damaged in transit,3499,Refunded
+RT0162,OD01188,2025-10-03,Size/fit issue,579,Refunded
+RT0163,OD01162,2025-10-04,Changed mind,969,Pending
+RT0164,OD01146,2025-10-04,Size/fit issue,2758,Refunded
+RT0165,OD01136,2025-10-05,Not as described,1079,Refunded
+RT0166,OD01279,2025-10-05,Size/fit issue,549,Refunded
+RT0167,OD01212,2025-10-05,Damaged in transit,619,Refunded
+RT0168,OD01145,2025-10-05,Size/fit issue,489,Refunded
+RT0169,OD01134,2025-10-06,Not as described,579,Refunded
+RT0170,OD01289,2025-10-07,Size/fit issue,979,Refunded
+RT0171,OD01291,2025-10-07,Size/fit issue,509,Refunded
+RT0172,OD01240,2025-10-07,Size/fit issue,0,Rejected
+RT0173,OD01241,2025-10-08,Changed mind,559,Refunded
+RT0174,OD01157,2025-10-08,Delivered late,3499,Refunded
+RT0175,OD01293,2025-10-08,Damaged in transit,679,Pending
+RT0176,OD01326,2025-10-08,Size/fit issue,509,Refunded
+RT0177,OD01259,2025-10-10,Wrong item delivered,269,Refunded
+RT0178,OD01179,2025-10-10,Delivered late,359,Refunded
+RT0179,OD01364,2025-10-10,Size/fit issue,549,Refunded
+RT0180,OD01225,2025-10-10,Size/fit issue,879,Refunded
+RT0181,OD01421,2025-10-11,Not as described,639,Refunded
+RT0182,OD01401,2025-10-12,Damaged in transit,0,Rejected
+RT0183,OD01400,2025-10-13,Damaged in transit,409,Pending
+RT0184,OD01338,2025-10-13,Size/fit issue,1958,Refunded
+RT0185,OD01358,2025-10-13,Not as described,979,Refunded
+RT0186,OD01438,2025-10-13,Damaged in transit,769,Refunded
+RT0187,OD01336,2025-10-14,Changed mind,1197,Pending
+RT0188,OD01402,2025-10-14,Damaged in transit,0,Rejected
+RT0189,OD01451,2025-10-15,Changed mind,379,Refunded
+RT0190,OD01310,2025-10-15,Changed mind,3538,Refunded
+RT0191,OD01377,2025-10-15,Changed mind,0,Rejected
+RT0192,OD01456,2025-10-15,Size/fit issue,829,Refunded
+RT0193,OD01337,2025-10-16,Changed mind,919,Refunded
+RT0194,OD01432,2025-10-17,Size/fit issue,579,Refunded
+RT0195,OD01453,2025-10-17,Changed mind,3238,Refunded
+RT0196,OD01371,2025-10-17,Not as described,5919,Refunded
+RT0197,OD01506,2025-10-17,Size/fit issue,1039,Refunded
+RT0198,OD01537,2025-10-18,Size/fit issue,0,Rejected
+RT0199,OD01398,2025-10-18,Size/fit issue,3117,Refunded
+RT0200,OD01558,2025-10-18,Changed mind,0,Rejected
+RT0201,OD01380,2025-10-18,Size/fit issue,639,Refunded
+RT0202,OD01427,2025-10-18,Changed mind,569,Refunded
+RT0203,OD01566,2025-10-18,Not as described,569,Refunded
+RT0204,OD01488,2025-10-19,Not as described,2049,Refunded
+RT0205,OD01611,2025-10-19,Size/fit issue,909,Refunded
+RT0206,OD01494,2025-10-19,Not as described,1559,Refunded
+RT0207,OD01394,2025-10-19,Delivered late,1039,Refunded
+RT0208,OD01535,2025-10-19,Not as described,0,Rejected
+RT0209,OD01425,2025-10-20,Not as described,2618,Refunded
+RT0210,OD01487,2025-10-20,Size/fit issue,1019,Refunded
+RT0211,OD01359,2025-10-20,Size/fit issue,0,Rejected
+RT0212,OD01551,2025-10-20,Size/fit issue,0,Rejected
+RT0213,OD01629,2025-10-20,Changed mind,499,Refunded
+RT0214,OD01638,2025-10-21,Not as described,1969,Refunded
+RT0215,OD01369,2025-10-21,Delivered late,1119,Refunded
+RT0216,OD01466,2025-10-21,Size/fit issue,569,Refunded
+RT0217,OD01464,2025-10-21,Changed mind,1969,Refunded
+RT0218,OD01665,2025-10-22,Not as described,469,Refunded
+RT0219,OD01459,2025-10-22,Size/fit issue,569,Refunded
+RT0220,OD01527,2025-10-22,Size/fit issue,919,Refunded
+RT0221,OD01590,2025-10-22,Delivered late,2519,Refunded
+RT0222,OD01640,2025-10-22,Changed mind,749,Refunded
+RT0223,OD01583,2025-10-23,Not as described,1559,Refunded
+RT0224,OD01623,2025-10-23,Not as described,979,Refunded
+RT0225,OD01594,2025-10-24,Changed mind,579,Refunded
+RT0226,OD01525,2025-10-24,Changed mind,1619,Refunded
+RT0227,OD01713,2025-10-25,Not as described,639,Refunded
+RT0228,OD01761,2025-10-25,Delivered late,1137,Refunded
+RT0229,OD01673,2025-10-25,Not as described,1119,Refunded
+RT0230,OD01695,2025-10-25,Delivered late,1258,Refunded
+RT0231,OD01599,2025-10-26,Size/fit issue,419,Refunded
+RT0232,OD01657,2025-10-26,Not as described,879,Refunded
+RT0233,OD01572,2025-10-26,Changed mind,509,Refunded
+RT0234,OD01653,2025-10-27,Size/fit issue,0,Rejected
+RT0235,OD01661,2025-10-27,Delivered late,879,Refunded
+RT0236,OD01624,2025-10-27,Size/fit issue,2049,Refunded
+RT0237,OD01635,2025-10-27,Delivered late,4098,Refunded
+RT0238,OD01627,2025-10-28,Damaged in transit,1309,Refunded
+RT0239,OD01784,2025-10-28,Size/fit issue,1619,Refunded
+RT0240,OD01667,2025-10-28,Size/fit issue,579,Refunded
+RT0241,OD01732,2025-10-28,Delivered late,0,Rejected
+RT0242,OD01682,2025-10-28,Not as described,979,Refunded
+RT0243,OD01724,2025-10-28,Changed mind,169,Refunded
+RT0244,OD01726,2025-10-29,Changed mind,0,Rejected
+RT0245,OD01825,2025-10-29,Not as described,979,Refunded
+RT0246,OD01831,2025-10-29,Not as described,569,Refunded
+RT0247,OD01585,2025-10-29,Delivered late,419,Refunded
+RT0248,OD01705,2025-10-30,Changed mind,0,Rejected
+RT0249,OD01749,2025-10-30,Not as described,469,Refunded
+RT0250,OD01815,2025-10-30,Wrong item delivered,2489,Refunded
+RT0251,OD01683,2025-10-31,Changed mind,758,Refunded
+RT0252,OD01597,2025-10-31,Not as described,829,Refunded
+RT0253,OD01718,2025-10-31,Size/fit issue,2478,Refunded
+RT0254,OD01851,2025-10-31,Changed mind,2339,Refunded
+RT0255,OD01787,2025-11-01,Changed mind,509,Refunded
+RT0256,OD01805,2025-11-01,Not as described,2589,Refunded
+RT0257,OD01856,2025-11-01,Not as described,0,Rejected
+RT0258,OD01867,2025-11-02,Not as described,569,Refunded
+RT0259,OD01649,2025-11-02,Not as described,509,Refunded
+RT0260,OD01733,2025-11-03,Size/fit issue,879,Refunded
+RT0261,OD01751,2025-11-03,Changed mind,1258,Refunded
+RT0262,OD01939,2025-11-04,Wrong item delivered,719,Refunded
+RT0263,OD01773,2025-11-04,Changed mind,1319,Refunded
+RT0264,OD02017,2025-11-04,Changed mind,979,Refunded
+RT0265,OD01858,2025-11-05,Damaged in transit,1909,Refunded
+RT0266,OD01808,2025-11-05,Delivered late,738,Refunded
+RT0267,OD01909,2025-11-05,Changed mind,838,Refunded
+RT0268,OD01859,2025-11-05,Damaged in transit,1169,Refunded
+RT0269,OD01832,2025-11-05,Size/fit issue,919,Refunded
+RT0270,OD01842,2025-11-06,Not as described,979,Refunded
+RT0271,OD01868,2025-11-06,Size/fit issue,929,Refunded
+RT0272,OD01956,2025-11-06,Size/fit issue,1039,Pending
+RT0273,OD01888,2025-11-06,Size/fit issue,919,Refunded
+RT0274,OD01889,2025-11-07,Size/fit issue,1039,Refunded
+RT0275,OD01963,2025-11-07,Not as described,0,Rejected
+RT0276,OD01989,2025-11-08,Size/fit issue,1239,Refunded
+RT0277,OD02005,2025-11-08,Size/fit issue,909,Pending
+RT0278,OD01986,2025-11-08,Delivered late,0,Rejected
+RT0279,OD02026,2025-11-08,Size/fit issue,998,Refunded
+RT0280,OD01776,2025-11-08,Not as described,199,Refunded
+RT0281,OD02010,2025-11-09,Changed mind,1119,Refunded
+RT0282,OD01952,2025-11-09,Wrong item delivered,5038,Refunded
+RT0283,OD01900,2025-11-09,Delivered late,269,Refunded
+RT0284,OD01982,2025-11-10,Damaged in transit,3499,Refunded
+RT0285,OD02060,2025-11-10,Changed mind,1309,Refunded
+RT0286,OD02042,2025-11-11,Not as described,1137,Refunded
+RT0287,OD01993,2025-11-11,Changed mind,1619,Refunded
+RT0288,OD01985,2025-11-11,Damaged in transit,149,Refunded
+RT0289,OD01997,2025-11-11,Size/fit issue,579,Refunded
+RT0290,OD01970,2025-11-11,Delivered late,1349,Refunded
+RT0291,OD02080,2025-11-11,Not as described,329,Refunded
+RT0292,OD02048,2025-11-12,Size/fit issue,569,Refunded
+RT0293,OD01984,2025-11-13,Delivered late,879,Refunded
+RT0294,OD02090,2025-11-13,Not as described,399,Refunded
+RT0295,OD01971,2025-11-14,Size/fit issue,919,Refunded
+RT0296,OD02139,2025-11-14,Size/fit issue,579,Pending
+RT0297,OD02108,2025-11-14,Size/fit issue,659,Refunded
+RT0298,OD02087,2025-11-14,Not as described,469,Refunded
+RT0299,OD02091,2025-11-15,Not as described,639,Pending
+RT0300,OD02154,2025-11-15,Size/fit issue,6147,Refunded
+RT0301,OD02088,2025-11-15,Not as described,469,Refunded
+RT0302,OD02051,2025-11-15,Changed mind,559,Refunded
+RT0303,OD02165,2025-11-16,Size/fit issue,3238,Refunded
+RT0304,OD02190,2025-11-16,Size/fit issue,919,Refunded
+RT0305,OD02047,2025-11-16,Damaged in transit,619,Refunded
+RT0306,OD02081,2025-11-16,Changed mind,509,Refunded
+RT0307,OD02261,2025-11-17,Size/fit issue,469,Refunded
+RT0308,OD02109,2025-11-17,Delivered late,929,Refunded
+RT0309,OD02159,2025-11-19,Size/fit issue,2038,Refunded
+RT0310,OD02238,2025-11-19,Size/fit issue,1098,Refunded
+RT0311,OD02227,2025-11-19,Size/fit issue,919,Pending
+RT0312,OD02225,2025-11-19,Size/fit issue,2049,Refunded
+RT0313,OD02177,2025-11-19,Size/fit issue,909,Refunded
+RT0314,OD02156,2025-11-20,Not as described,569,Pending
+RT0315,OD02269,2025-11-20,Wrong item delivered,469,Refunded
+RT0316,OD02163,2025-11-21,Not as described,6147,Refunded
+RT0317,OD02262,2025-11-22,Size/fit issue,1619,Refunded
+RT0318,OD02325,2025-11-23,Not as described,979,Refunded
+RT0319,OD02199,2025-11-23,Wrong item delivered,0,Rejected
+RT0320,OD02321,2025-11-24,Changed mind,419,Refunded
+RT0321,OD02263,2025-11-24,Delivered late,499,Refunded
+RT0322,OD02333,2025-11-24,Not as described,379,Pending
+RT0323,OD02304,2025-11-25,Changed mind,698,Refunded
+RT0324,OD02338,2025-11-25,Size/fit issue,919,Refunded
+RT0325,OD02363,2025-11-25,Size/fit issue,0,Rejected
+RT0326,OD02359,2025-11-26,Size/fit issue,1239,Refunded
+RT0327,OD02379,2025-11-27,Wrong item delivered,1769,Refunded
+RT0328,OD02308,2025-11-27,Wrong item delivered,2049,Refunded
+RT0329,OD02322,2025-11-27,Wrong item delivered,559,Refunded
+RT0330,OD02381,2025-11-28,Size/fit issue,469,Refunded
+RT0331,OD02382,2025-11-28,Not as described,1079,Refunded
+RT0332,OD02385,2025-11-29,Size/fit issue,1619,Refunded
+RT0333,OD02445,2025-11-29,Wrong item delivered,0,Rejected
+RT0334,OD02293,2025-11-29,Delivered late,369,Pending
+RT0335,OD02470,2025-11-30,Wrong item delivered,509,Pending
+RT0336,OD02377,2025-11-30,Size/fit issue,2519,Refunded
+RT0337,OD02455,2025-12-01,Size/fit issue,1039,Refunded
+RT0338,OD02451,2025-12-01,Not as described,1138,Refunded
+RT0339,OD02402,2025-12-02,Not as described,2049,Refunded
+RT0340,OD02452,2025-12-02,Size/fit issue,549,Refunded
+RT0341,OD02435,2025-12-02,Delivered late,4887,Refunded
+RT0342,OD02440,2025-12-03,Size/fit issue,919,Refunded
+RT0343,OD02463,2025-12-05,Not as described,5919,Refunded
+RT0344,OD02477,2025-12-08,Size/fit issue,969,Refunded
+RT0345,OD02573,2025-12-08,Size/fit issue,379,Refunded
+RT0346,OD02485,2025-12-08,Changed mind,579,Refunded
+RT0347,OD02405,2025-12-08,Size/fit issue,919,Pending
+RT0348,OD02454,2025-12-08,Size/fit issue,269,Refunded
+RT0349,OD02600,2025-12-08,Not as described,639,Pending
+RT0350,OD02526,2025-12-09,Size/fit issue,919,Refunded
+RT0351,OD02505,2025-12-09,Changed mind,549,Pending
+RT0352,OD02567,2025-12-10,Delivered late,919,Refunded
+RT0353,OD02511,2025-12-11,Changed mind,1539,Refunded
+RT0354,OD02513,2025-12-12,Changed mind,1319,Refunded
+RT0355,OD02661,2025-12-14,Size/fit issue,559,Refunded
+RT0356,OD02561,2025-12-14,Size/fit issue,919,Pending
+RT0357,OD02697,2025-12-15,Wrong item delivered,579,Refunded
+RT0358,OD02628,2025-12-16,Not as described,979,Refunded
+RT0359,OD02689,2025-12-16,Size/fit issue,0,Rejected
+RT0360,OD02607,2025-12-16,Damaged in transit,5919,Refunded
+RT0361,OD02737,2025-12-17,Wrong item delivered,919,Refunded
+RT0362,OD02739,2025-12-19,Not as described,979,Refunded
+RT0363,OD02793,2025-12-19,Wrong item delivered,559,Refunded
+RT0364,OD02638,2025-12-20,Size/fit issue,1019,Refunded
+RT0365,OD02656,2025-12-20,Size/fit issue,379,Refunded
+RT0366,OD02664,2025-12-21,Size/fit issue,1758,Refunded
+RT0367,OD02678,2025-12-22,Size/fit issue,1919,Refunded
+RT0368,OD02733,2025-12-23,Not as described,979,Refunded
+RT0369,OD02802,2025-12-23,Delivered late,0,Rejected
+RT0370,OD02752,2025-12-23,Wrong item delivered,349,Refunded
+RT0371,OD02694,2025-12-23,Wrong item delivered,379,Refunded
+RT0372,OD02814,2025-12-24,Not as described,409,Refunded
+RT0373,OD02720,2025-12-24,Wrong item delivered,0,Rejected
+RT0374,OD02812,2025-12-25,Size/fit issue,919,Refunded
+RT0375,OD02885,2025-12-25,Size/fit issue,919,Refunded
+RT0376,OD02764,2025-12-26,Changed mind,3029,Refunded
+RT0377,OD02804,2025-12-26,Wrong item delivered,919,Refunded
+RT0378,OD02822,2025-12-26,Size/fit issue,979,Refunded
+RT0379,OD02792,2025-12-28,Size/fit issue,1838,Refunded
+RT0380,OD02827,2025-12-29,Damaged in transit,269,Refunded
+RT0381,OD02861,2025-12-30,Not as described,1039,Pending
+RT0382,OD02829,2025-12-31,Changed mind,479,Refunded
+RT0383,OD02876,2025-12-31,Not as described,379,Refunded
+RT0384,OD02872,2025-12-31,Size/fit issue,269,Refunded
+RT0385,OD02897,2026-01-03,Size/fit issue,1319,Refunded
+RT0386,OD02880,2026-01-03,Not as described,1349,Pending
+RT0387,OD02928,2026-01-05,Size/fit issue,929,Refunded
+RT0388,OD02912,2026-01-05,Not as described,979,Refunded
+RT0389,OD02931,2026-01-06,Size/fit issue,0,Rejected
+RT0390,OD02965,2026-01-07,Not as described,419,Refunded
+RT0391,OD02994,2026-01-07,Damaged in transit,759,Refunded
+RT0392,OD02949,2026-01-07,Damaged in transit,1539,Refunded
+RT0393,OD02951,2026-01-08,Damaged in transit,679,Refunded
+RT0394,OD02981,2026-01-09,Size/fit issue,919,Refunded
+RT0395,OD02918,2026-01-11,Delivered late,1619,Refunded
+RT0396,OD02972,2026-01-13,Delivered late,419,Refunded
