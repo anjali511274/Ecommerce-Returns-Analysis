@@ -1,5 +1,7 @@
 # E-Commerce Sales & Returns Analysis
+## Dashboard Preview
 
+![E-Commerce Returns Dashboard](dashboard.png)
 ## Project Overview
 An end-to-end data analytics project focused on understanding e-commerce sales, product returns, seller performance, delivery trends, and refund exposure.
 
